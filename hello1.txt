@@ -1,1 +1,1 @@
-"here is smth new" 
+"hello this is text typed in a new branch" 
